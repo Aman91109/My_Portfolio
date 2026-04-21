@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aman Kumar | Data Science Engineer</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Fira+Code:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- GSAP & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+
+<body>
+    <!-- Page Loader -->
+    <div id="loader">
+        <div class="loader-content">
+            <span class="blinking-cursor">_</span>
+            <p id="boot-text">Booting system... Loading modules...</p>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+
+    <!-- 3D Canvas Background -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Matrix Rain (Optional Overlay) -->
+    <canvas id="matrix-canvas"></canvas>
+
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <a href="#home" class="logo-container">
+            <img src="assets/image.jpg" alt="Aman Logo" class="profile-logo">
+            <div class="logo glitch-hover" data-text="Aman_Kumar">Aman_Kumar</div>
+        </a>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section">
+            <div class="hero-content">
+                <div class="terminal-box">
+                    <p class="typewriter-1"></p>
+                    <h1 class="glitch" data-text="Hi, I'm Aman Kumar">Hi, I'm Aman Kumar</h1>
+                    <h2 class="role neon-text">Data Science Engineer | AI Specialist</h2>
+                </div>
+                <div class="cta-container">
+                    <a href="#projects" class="neon-btn">[ Access Projects ]</a>
+                    <a href="https://image2url.com/r2/default/documents/1774977661276-1b34bf60-e2ae-4864-8df6-dc8f3f4d4dbb.pdf"
+                        target="_blank" class="neon-btn outline">[ View Resume ]</a>
+                    <a href="#contact" class="neon-btn outline">[ Contact Terminal ]</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dynamic Slogan Divider -->
+        <div class="slogan-divider">
+            <h3 class="neon-text-small">उद्यमेन हि सिध्यन्ति कार्याणि न मनोरथैः ⚙️💡</h3>
+            <p class="slogan-translation">"Effort achieves goals, not mere wishes."</p>
+            <p class="slogan-sub">> The Engineer's Directive //</p>
+        </div>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <h2 class="section-title glitch-hover" data-text="< About_Me />">&lt; About_Me /&gt;</h2>
+            <div class="about-container">
+                <div class="terminal-box bio-box">
+                    <div class="terminal-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="terminal-title">user@aman:~</span>
+                    </div>
+                    <div class="terminal-body" id="bio-text">
+                        <!-- GSAP Typed text goes here -->
+                    </div>
+                </div>
+                <div class="timeline-box">
+                    <h3>System Logs // Timeline</h3>
+                    <div class="timeline-item">
+                        <span class="date">2022 - 2026</span>
+                        <h4>B.Tech CSE Graduation</h4>
+                        <p>Delhi Technical Campus (Affiliated to GGSIP University) New Delhi.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="date">2021</span>
+                        <h4>12th Standard</h4>
+                        <p>St. Joseph's Senior Secondary School, Muzaffarpur Bihar 842001</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="date">2019</span>
+                        <h4>10th Standard</h4>
+                        <p>St. Joseph's Senior Secondary School, Muzaffarpur Bihar 842001</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <h2 class="section-title glitch-hover" data-text="< System_Modules />">&lt; System_Modules /&gt;</h2>
+            <div class="skills-grid">
+                <!-- Skill items -->
+                <div class="skill-card">
+                    <div class="skill-icon">🐍</div>
+                    <h3>Python</h3>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 95%;"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">💻</div>
+                    <h3>C</h3>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 85%;"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🗃️</div>
+                    <h3>SQL</h3>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 90%;"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🤖</div>
+                    <h3>Machine Learning</h3>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 90%;"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🧠</div>
+                    <h3>Deep Learning</h3>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 85%;"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🗣️</div>
+                    <h3>NLP</h3>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 85%;"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">💬</div>
+                    <h3>LLM</h3>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 80%;"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">✨</div>
+                    <h3>Generative AI</h3>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 85%;"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🕵️‍♂️</div>
+                    <h3>AI Agents</h3>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 80%;"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">➕</div>
+                    <h3>And many more...</h3>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 100%;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <h2 class="section-title glitch-hover" data-text="< Deployed_Systems />">&lt; Deployed_Systems /&gt;</h2>
+            <div class="projects-grid" id="projects-container">
+                <!-- AgroVaani -->
+                <div class="project-card terminal-box">
+                    <h3 style="color: var(--secondary-neon); font-family: var(--font-heading);">AgroVaani</h3>
+                    <p style="margin-top: 10px; color: #ccc;">Agricultural advisory system using AI and Machine Learning.</p>
+                    <div class="tech-stack">
+                        <span style="color:var(--primary-neon)">[Python]</span> 
+                        <span style="color:var(--primary-neon)">[Machine Learning]</span>
+                    </div>
+                    <p style="font-size: 0.85rem; margin-bottom: 15px; color: #888;">> Repository: <a href="https://github.com/Aman91109/AgroVaani" target="_blank" style="color: var(--secondary-neon); text-decoration: none; word-break: break-all;">https://github.com/Aman91109/AgroVaani</a></p>
+                    <div class="project-links">
+                        <a href="https://github.com/Aman91109/AgroVaani" target="_blank" class="neon-btn">[ Access ]</a>
+                        <a href="https://agrovaanii.lovable.app" target="_blank" class="neon-btn outline">[ Live Demo ]</a>
+                    </div>
+                </div>
+
+                <!-- Crop Disease Detection -->
+                <div class="project-card terminal-box">
+                    <h3 style="color: var(--secondary-neon); font-family: var(--font-heading);">Crop Disease Detection</h3>
+                    <p style="margin-top: 10px; color: #ccc;">Computer vision platform for identifying and diagnosing crop afflictions.</p>
+                    <div class="tech-stack">
+                        <span style="color:var(--primary-neon)">[Python]</span> 
+                        <span style="color:var(--primary-neon)">[OpenCV]</span> 
+                        <span style="color:var(--primary-neon)">[Deep Learning]</span>
+                    </div>
+                    <p style="font-size: 0.85rem; margin-bottom: 15px; color: #888;">> Repository: <a href="https://github.com/Aman91109/Crop-Disease-Detection-System" target="_blank" style="color: var(--secondary-neon); text-decoration: none; word-break: break-all;">https://github.com/Aman91109/Crop-Disease-Detection-System</a></p>
+                    <div class="project-links">
+                        <a href="https://github.com/Aman91109/Crop-Disease-Detection-System" target="_blank" class="neon-btn">[ Access ]</a>
+                    </div>
+                </div>
+
+                <!-- Medical Insurance Cost Prediction -->
+                <div class="project-card terminal-box">
+                    <h3 style="color: var(--secondary-neon); font-family: var(--font-heading);">Medical Insurance Cost Prediction</h3>
+                    <p style="margin-top: 10px; color: #ccc;">Predictive model that estimates precise healthcare costs using regression.</p>
+                    <div class="tech-stack">
+                        <span style="color:var(--primary-neon)">[Python]</span> 
+                        <span style="color:var(--primary-neon)">[Scikit-Learn]</span> 
+                        <span style="color:var(--primary-neon)">[Data Science]</span>
+                    </div>
+                    <p style="font-size: 0.85rem; margin-bottom: 15px; color: #888;">> Repository: <a href="https://github.com/Aman91109/Medical-Insurance-Cost-Prediction" target="_blank" style="color: var(--secondary-neon); text-decoration: none; word-break: break-all;">https://github.com/Aman91109/Medical-Insurance-Cost-Prediction</a></p>
+                    <div class="project-links">
+                        <a href="https://github.com/Aman91109/Medical-Insurance-Cost-Prediction" target="_blank" class="neon-btn">[ Access ]</a>
+                    </div>
+                </div>
+
+                <!-- Diabetes Prediction -->
+                <div class="project-card terminal-box">
+                    <h3 style="color: var(--secondary-neon); font-family: var(--font-heading);">Diabetes Prediction</h3>
+                    <p style="margin-top: 10px; color: #ccc;">An AI diagnostic modeling tool to predict early-stage diabetes risks.</p>
+                    <div class="tech-stack">
+                        <span style="color:var(--primary-neon)">[Python]</span> 
+                        <span style="color:var(--primary-neon)">[Pandas]</span> 
+                        <span style="color:var(--primary-neon)">[Analytics]</span>
+                    </div>
+                    <p style="font-size: 0.85rem; margin-bottom: 15px; color: #888;">> Repository: <a href="https://github.com/Aman91109/Diabetes_Prediction" target="_blank" style="color: var(--secondary-neon); text-decoration: none; word-break: break-all;">https://github.com/Aman91109/Diabetes_Prediction</a></p>
+                    <div class="project-links">
+                        <a href="https://github.com/Aman91109/Diabetes_Prediction" target="_blank" class="neon-btn">[ Access ]</a>
+                    </div>
+                </div>
+
+                <!-- News Feed Web App -->
+                <div class="project-card terminal-box">
+                    <h3 style="color: var(--secondary-neon); font-family: var(--font-heading);">News Feed Web App</h3>
+                    <p style="margin-top: 10px; color: #ccc;">A Python-based realtime news aggregation application.</p>
+                    <div class="tech-stack">
+                        <span style="color:var(--primary-neon)">[Python]</span> 
+                        <span style="color:var(--primary-neon)">[APIs]</span>
+                    </div>
+                    <p style="font-size: 0.85rem; margin-bottom: 15px; color: #888;">> Repository: <a href="https://github.com/Aman91109/news_feed_web_app.py" target="_blank" style="color: var(--secondary-neon); text-decoration: none; word-break: break-all;">https://github.com/Aman91109/news_feed_web_app.py</a></p>
+                    <div class="project-links">
+                        <a href="https://github.com/Aman91109/news_feed_web_app.py" target="_blank" class="neon-btn">[ Access ]</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Certs Section -->
+        <section id="experience" class="experience section">
+            <h2 class="section-title glitch-hover" data-text="< Certifications />">&lt; Certifications /&gt;</h2>
+            <div class="certs-grid">
+                <div class="holo-card">
+                    <div class="holo-content">
+                        <h3>AICTE-Edunet Internship (AI & Cloud)</h3>
+                        <p>4-week internship leveraging SkillsBuild & IBM Cloud Platform in Emerging Technologies (June - July 2024).</p>
+                        <a href="http://digil.ink/l/21814hZdTaL" target="_blank" class="neon-btn outline" style="margin-top: 15px; display: inline-block; padding: 5px 10px; font-size: 0.8rem; text-decoration: none;">[ View Certificate ]</a>
+                        <span class="holo-glow"></span>
+                    </div>
+                </div>
+                <div class="holo-card">
+                    <div class="holo-content">
+                        <h3>Cyber Security Awareness (NIELIT)</h3>
+                        <p>1-week online training program on common threats, social engineering, and security (Feb 2024).</p>
+                        <a href="http://digil.ink/l/21820a74BkY" target="_blank" class="neon-btn outline" style="margin-top: 15px; display: inline-block; padding: 5px 10px; font-size: 0.8rem; text-decoration: none;">[ View Certificate ]</a>
+                        <span class="holo-glow"></span>
+                    </div>
+                </div>
+                <div class="holo-card">
+                    <div class="holo-content">
+                        <h3>AI For India 2.0 (GUVI)</h3>
+                        <p>Successful completion of online skilling course on Artificial Intelligence (August 2023).</p>
+                        <a href="https://www.image2url.com/r2/default/images/1776676902394-9a4efcaf-319b-448b-b067-e54996193502.jpg" target="_blank" class="neon-btn outline" style="margin-top: 15px; display: inline-block; padding: 5px 10px; font-size: 0.8rem; text-decoration: none;">[ View Certificate ]</a>
+                        <span class="holo-glow"></span>
+                    </div>
+                </div>
+                <div class="holo-card">
+                    <div class="holo-content">
+                        <h3>Web Design Certification (GUVI)</h3>
+                        <p>Achievement for 'My APSSDC, My Website' course completion at GUVI's Skill-A-Thon.</p>
+                        <a href="https://www.image2url.com/r2/default/images/1776676960768-ca09d381-9861-4b2d-ae38-726cffd0fb0b.png" target="_blank" class="neon-btn outline" style="margin-top: 15px; display: inline-block; padding: 5px 10px; font-size: 0.8rem; text-decoration: none;">[ View Certificate ]</a>
+                        <span class="holo-glow"></span>
+                    </div>
+                </div>
+                <div class="holo-card">
+                    <div class="holo-content">
+                        <h3>Hospitality & Hotel Admin</h3>
+                        <p>Online training program certified by Skill India and ITM Edutech Training (Dec 2021).</p>
+                        <a href="http://digil.ink/l/21824ITW7LB" target="_blank" class="neon-btn outline" style="margin-top: 15px; display: inline-block; padding: 5px 10px; font-size: 0.8rem; text-decoration: none;">[ View Certificate ]</a>
+                        <span class="holo-glow"></span>
+                    </div>
+                </div>
+                <div class="holo-card">
+                    <div class="holo-content">
+                        <h3>AI & Data Analytics (AICTE/Shell)</h3>
+                        <p>4-week internship on Green Skills under Skills4Future program (Aug-Sep 2025).</p>
+                        <a href="https://www.image2url.com/r2/default/images/1776677924686-c21a5196-1b97-40c0-ada6-762b8918696d.jpeg" target="_blank" class="neon-btn outline" style="margin-top: 15px; display: inline-block; padding: 5px 10px; font-size: 0.8rem; text-decoration: none;">[ View Certificate ]</a>
+                        <span class="holo-glow"></span>
+                    </div>
+                </div>
+                <div class="holo-card">
+                    <div class="holo-content">
+                        <h3>IBM SkillsBuild (CSRBOX)</h3>
+                        <p>Project Based Learning Program - Decoding Data: Insights and Impact through Analytics (July-Aug 2025).</p>
+                        <a href="https://www.image2url.com/r2/default/images/1776677961063-214c73d2-dc2c-49cc-ac5b-47da06d809f0.jpeg" target="_blank" class="neon-btn outline" style="margin-top: 15px; display: inline-block; padding: 5px 10px; font-size: 0.8rem; text-decoration: none;">[ View Certificate ]</a>
+                        <span class="holo-glow"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <h2 class="section-title glitch-hover" data-text="< Init_Connection />">&lt; Init_Connection /&gt;</h2>
+            <div class="contact-terminal terminal-box">
+                <div class="terminal-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                    <span class="terminal-title">root@server:~/contact</span>
+                </div>
+                <div class="contact-info"
+                    style="margin-bottom: 25px; color: var(--text-color); background: rgba(0, 255, 159, 0.05); padding: 15px; border-left: 2px solid var(--primary-neon);">
+                    <p style="margin-bottom: 8px;"><span style="color: var(--primary-neon);">> mailto:</span> <a
+                            href="mailto:amank32102@gmail.com"
+                            style="color: #e0e0e0; text-decoration: none; border-bottom: 1px dashed #555; transition: 0.3s;"
+                            onmouseover="this.style.borderColor='var(--primary-neon)'; this.style.color='var(--primary-neon)';"
+                            onmouseout="this.style.borderColor='#555'; this.style.color='#e0e0e0';">amank32102@gmail.com</a>
+                    </p>
+                    <p><span style="color: var(--primary-neon);">> tel:</span> <a href="tel:+919508725672"
+                            style="color: #e0e0e0; text-decoration: none; border-bottom: 1px dashed #555; transition: 0.3s;"
+                            onmouseover="this.style.borderColor='var(--primary-neon)'; this.style.color='var(--primary-neon)';"
+                            onmouseout="this.style.borderColor='#555'; this.style.color='#e0e0e0';">+91 9508725672</a>
+                    </p>
+                </div>
+                <form id="contact-form" class="terminal-form">
+                    <div class="form-group">
+                        <label for="name">&gt; Enter Name:</label>
+                        <input type="text" id="name" required autocomplete="off">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">&gt; Enter Email:</label>
+                        <input type="email" id="email" required autocomplete="off">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">&gt; Enter Message:</label>
+                        <textarea id="message" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="neon-submit">[ Transmit Message ]</button>
+                    <div id="form-status" class="form-status"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section brand-section">
+                <div class="logo-container" style="margin-bottom: 15px;">
+                    <img src="assets/image.jpg" alt="Aman Logo" class="profile-logo" style="width: 50px; height: 50px;">
+                    <h3 class="logo-text glitch-hover" style="font-size: 1.8rem;" data-text="Aman_Kumar">Aman_Kumar</h3>
+                </div>
+                <p>Data Science Engineer applying AI and Data Analytics to solve real-world problems.</p>
+                <div class="system-status">
+                    <span class="dot green"></span> System Online <br>
+                    <span style="display:inline-block; margin-top:5px;"><span class="dot yellow"></span> Open to Work /
+                        Hire</span>
+                </div>
+            </div>
+
+            <div class="footer-section links-section">
+                <h4>> core_modules</h4>
+                <nav class="footer-nav">
+                    <a href="#about">~/about_me</a>
+                    <a href="#skills">~/system_modules</a>
+                    <a href="#projects">~/deployed_systems</a>
+                    <a href="#contact">~/init_connection</a>
+                </nav>
+            </div>
+
+            <div class="footer-section social-section">
+                <h4>> network_nodes</h4>
+                <div class="social-links">
+                    <a href="https://github.com/Aman91109" target="_blank" class="neon-icon">GH</a>
+                    <a href="https://www.linkedin.com/in/aman-kumar-735905321?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                        target="_blank" class="neon-icon">IN</a>
+                    <a href="https://unstop.com/u/amansin1302" target="_blank" class="neon-icon" title="Unstop">UN</a>
+                    <a href="https://whatsapp.com/channel/0029Vb7VEom6mYPErMHmmV2y" target="_blank"
+                        class="neon-icon">WA</a>
+                    <a href="https://www.instagram.com/amansingh_21.08?igsh=dGpraWgxNTk0Y2ph" target="_blank"
+                        class="neon-icon">IG</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p class="footer-text">© 2026 Aman Kumar | System Secure v1.0.0</p>
+            <a href="#home" class="scroll-top neon-btn outline">[ ^ Return_to_Top ]</a>
+        </div>
+    </footer>
+
+    <!-- Custom Scripts -->
+    <script src="js/three-bg.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
